@@ -1,0 +1,9 @@
+{
+  "checked_utc": "2026-12-08T01:47:08.518031+00:00",
+  "scope": "Fresh extraction with no local build output, private identities or corpus cache",
+  "maven_tests_passed": true,
+  "re_downloaded_corpora": 3,
+  "verified_original_files": 31,
+  "http_groups_without_browser": 13,
+  "source_manifest_sha256": "4d2627691adfb077c6e795f733bda1cc3fc0b90638e158ced26431a286c83ef0"
+}

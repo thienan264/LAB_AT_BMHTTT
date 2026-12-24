@@ -1,0 +1,373 @@
+{
+  "scope": "Final source state at packaging; raw corpus cache and personal keys excluded",
+  "files": {
+    ".gitignore": {
+      "sha256": "0b7490a77888a720bafc6ae9c91d738889e68d55097fe3e03b60fec0a2791f48",
+      "size_bytes": 273
+    },
+    "README.md": {
+      "sha256": "8ab41a238e1d3f606ecacd4c83384961ab9dd449ffa5d993df2d16d3a0ba89d6",
+      "size_bytes": 9654
+    },
+    "data/corpora.lock.json": {
+      "sha256": "4481e38c7ee972f96997f0bd18be9fc1b17b542a8fc2a3def100847cf48eceed",
+      "size_bytes": 11556
+    },
+    "data/literature_4papers.json": {
+      "sha256": "282e5283b5a7d8c7ae354a84afdd7f6763a6eedf457685ee0acf5c2a5e5fc7c0",
+      "size_bytes": 2277
+    },
+    "data/speaker_notes_7_muc.json": {
+      "sha256": "a26f5e68a8444909eb419df9e52e2c21cc7f7b14b6dfa4ffdac3b3b3b91f45ef",
+      "size_bytes": 9901
+    },
+    "environment.lock.json": {
+      "sha256": "9c1653411733376df4c4b04a6afb39a4485aaa6affc46419838251f7db5030ba",
+      "size_bytes": 500
+    },
+    "pom.xml": {
+      "sha256": "332ce5214e050185e637e5c21bdacf5fffe6389f7a2378b993043ffb69bb8697",
+      "size_bytes": 3260
+    },
+    "scripts/analyze_corpus_study.py": {
+      "sha256": "38b2d8a9be566c31b70092b1dd274ac64979dc0515b8d2a1278ac7629489cec9",
+      "size_bytes": 9218
+    },
+    "scripts/analyze_final.py": {
+      "sha256": "4a1a1dfc7f7663e6a215bc13eb9791ef6a2e615a7a7015da94cfb15142f32ba5",
+      "size_bytes": 8062
+    },
+    "scripts/build_final_documents.py": {
+      "sha256": "ec146c47ff2a2cfe50ba518966e6ac7a852e6edf767ad83acd4ec84070f07120",
+      "size_bytes": 70729
+    },
+    "scripts/build_plain_presentation.py": {
+      "sha256": "d055ae6343462fbdf7b357a59bcbfeb889315f13f2bce955b0b51a5d7db882ba",
+      "size_bytes": 31045
+    },
+    "scripts/check_final.py": {
+      "sha256": "16325c8ba40584d6e700013c36f5986a73559a0068c9eac410cfc32916310b5a",
+      "size_bytes": 14846
+    },
+    "scripts/check_upgrade.py": {
+      "sha256": "44b521b6d85aff08bf9f17bd528e1f22597125ae53972457f84a089b09e20752",
+      "size_bytes": 6784
+    },
+    "scripts/create_documents.py": {
+      "sha256": "402275d9caf6e8836704681913dc74a2b0b0d30f2106f83915b62bb56a3ecbdc",
+      "size_bytes": 15382
+    },
+    "scripts/create_team_presentation.py": {
+      "sha256": "2a051388e4b5a725f03f97139cdd9eb2582f939af8bf11e4a1ce4b2e387506a0",
+      "size_bytes": 29521
+    },
+    "scripts/create_upgrade_documents.py": {
+      "sha256": "b9cf8d6aaf86ece7ae650d9cff98fbb1d9b66e1e8f3b39d8337bcc69267f4b06",
+      "size_bytes": 10581
+    },
+    "scripts/demo.py": {
+      "sha256": "13365b437eef4d50325d2ba069ac9bfa75a2d7224cc74da664fc576a0abefdc2",
+      "size_bytes": 4029
+    },
+    "scripts/final_demo.py": {
+      "sha256": "f1a634205b48f2ea5acc9c2281e6788e7fe54a9ca29075d4d2492bd84a940fba",
+      "size_bytes": 4590
+    },
+    "scripts/finalize_evidence.py": {
+      "sha256": "ee18264315d1364c2e4615314ce279b71f724a5907f6c3779e0be3270334c625",
+      "size_bytes": 3686
+    },
+    "scripts/generate_nist_vectors.py": {
+      "sha256": "554754e8dfa7fc5e0e0ada47a98a55cd107445605a0f41164cd9eb3a42f92fd6",
+      "size_bytes": 4699
+    },
+    "scripts/package_corpus_study.py": {
+      "sha256": "d49f9c9e21d92af42bd03352256ea8da5c54b143b02f0aefad8269a2d73ab032",
+      "size_bytes": 5781
+    },
+    "scripts/package_evidence.py": {
+      "sha256": "318e54f38889543c84914537d152ce08e5d6e8c0570a4b8a7c17ef42a62bb2a7",
+      "size_bytes": 1511
+    },
+    "scripts/package_final.py": {
+      "sha256": "1262eee7da69b9275c8bec6a636fe3a51e12c44942479a8f32954b7a3081d103",
+      "size_bytes": 2888
+    },
+    "scripts/package_submission.py": {
+      "sha256": "36c31cd26095fc244c147928d5c67244c4573631fa8b962dc7c61a87166d8ff7",
+      "size_bytes": 1862
+    },
+    "scripts/prepare_acvp.py": {
+      "sha256": "992de930235b8e90c77ccd8a22f28b9715ba53d6e2c08b55932ef7164d56d1ca",
+      "size_bytes": 2337
+    },
+    "scripts/prepare_real_corpora.py": {
+      "sha256": "ac034f7eeb737e68213abf79d437e86b60c5414544a78c327ee982d77ce8bfc3",
+      "size_bytes": 5879
+    },
+    "scripts/redesign_team_presentation.py": {
+      "sha256": "b3eb5bef229bd762e2f41743cc109573fd027b47836932ee6f67de19041fbd07",
+      "size_bytes": 17997
+    },
+    "scripts/requirements-final.lock.txt": {
+      "sha256": "43c275a4b3e43ef0ae320c22f21f84158af16489b6bc5e46f5f68bb42989010a",
+      "size_bytes": 392
+    },
+    "scripts/requirements-final.txt": {
+      "sha256": "3d0d3a0505b8e53151e44e44a65f9d4ea88b1493eb594616e2bb2c98e093b0d1",
+      "size_bytes": 179
+    },
+    "scripts/run_corpus_study.py": {
+      "sha256": "5ee55754be49f78b8474eb892d7769241f9680de7576568a754cb06529fd842f",
+      "size_bytes": 3789
+    },
+    "scripts/run_final.py": {
+      "sha256": "fa917063c5f36c4dcda1ffe0530c3ad0b0bccc4f0105ff73bc2f90872bf9c84b",
+      "size_bytes": 3890
+    },
+    "scripts/run_midterm.sh": {
+      "sha256": "74ffa4316b6c7ae994ea0c1bedd28cfb1a039504c4164a8982309503286b0c60",
+      "size_bytes": 1268
+    },
+    "scripts/setup_nist_source.py": {
+      "sha256": "8b174a693c5f4ea9026356d0557e04e8d3d7c5d39e53e668d1ea6c654703984e",
+      "size_bytes": 1543
+    },
+    "scripts/smoke_web.py": {
+      "sha256": "1f1faca1a8046ead652de463b1edc1a5f1348ba05995757578247d87b05f8821",
+      "size_bytes": 1742
+    },
+    "scripts/summarize_results.py": {
+      "sha256": "97fe4c5599b4dc34ea4750a1f476306bf8e81e1770c6f90b1da7887c519a6d7d",
+      "size_bytes": 3613
+    },
+    "scripts/tamper_file.py": {
+      "sha256": "90d199dbe5ed4a7a92dedf7abe77ab9dbd583b29200bf8d4f3f72d3ad0f3bdaf",
+      "size_bytes": 1950
+    },
+    "scripts/verify_data.py": {
+      "sha256": "b7d5c15f83c07e535b96c0b07a853a3a6d883b824d190adf51d5df52f1e68412",
+      "size_bytes": 450
+    },
+    "scripts/word_document.py": {
+      "sha256": "3e3a90b966b6db17dd10d429aa9a8a0f213f477e674314e75d104030dc936da8",
+      "size_bytes": 3632
+    },
+    "src/main/java/vn/edu/atbm/mssv1150080127/crypto/AesGcm.java": {
+      "sha256": "5d5736552a2ff7fb7c376ff74dc0eaae167885313169bd264498cf6d69818eed",
+      "size_bytes": 1079
+    },
+    "src/main/java/vn/edu/atbm/mssv1150080127/crypto/GzipUtil.java": {
+      "sha256": "b6b1a66ac3def075d460fad9a62172ce5c670ba9f5af4c1157fa4af879b98f7b",
+      "size_bytes": 2323
+    },
+    "src/main/java/vn/edu/atbm/mssv1150080127/crypto/LocalIdentity.java": {
+      "sha256": "f412c57d6a5f689012acdd8f8849ff61fd66e72cb920b22171f3a0412f2d85e1",
+      "size_bytes": 2167
+    },
+    "src/main/java/vn/edu/atbm/mssv1150080127/crypto/PayloadCipher.java": {
+      "sha256": "dbc41228246ef1de3561f2dd8e4d12185e57554fd04103f62648ba3b2ecc4fb0",
+      "size_bytes": 2450
+    },
+    "src/main/java/vn/edu/atbm/mssv1150080127/crypto/RsaKeyManager.java": {
+      "sha256": "5b7e8894fb4271c07b5718532b4d3a700033e63358654ad68afd3ed8e82157c0",
+      "size_bytes": 1267
+    },
+    "src/main/java/vn/edu/atbm/mssv1150080127/crypto/RsaOaep.java": {
+      "sha256": "516c2e605f141177638cfe616f3d539dcdbf1881a1710cc13ab0128d867f2470",
+      "size_bytes": 1264
+    },
+    "src/main/java/vn/edu/atbm/mssv1150080127/crypto/SecurePackageEngine.java": {
+      "sha256": "4bdfbae5df76e22cd83ab30c7b0fa89f6276a12340faf9a56230ff3a9a445862",
+      "size_bytes": 7333
+    },
+    "src/main/java/vn/edu/atbm/mssv1150080127/crypto/SignedPackage.java": {
+      "sha256": "8c15f022d3ef75c28a3af5180a413cf397cb27fad641576dc3a6e8b8617a68be",
+      "size_bytes": 2162
+    },
+    "src/main/java/vn/edu/atbm/mssv1150080127/experiment/CorpusBenchmark.java": {
+      "sha256": "98a8aa8d2903b1b03d11565a6a2c2c09b277a8d0907888e45d753e7675df77e2",
+      "size_bytes": 9052
+    },
+    "src/main/java/vn/edu/atbm/mssv1150080127/experiment/CorpusSecurity.java": {
+      "sha256": "b9f1563c198958dd0fe4735f18a78792fe153bb3b70aa413d17317d225617db0",
+      "size_bytes": 5426
+    },
+    "src/main/java/vn/edu/atbm/mssv1150080127/experiment/FinalBenchmark.java": {
+      "sha256": "3e343055b5da0494954ade8269c73120e6df0fe6f12ce65260e4415de89b6077",
+      "size_bytes": 10604
+    },
+    "src/main/java/vn/edu/atbm/mssv1150080127/experiment/MidtermBenchmark.java": {
+      "sha256": "ecb6a58c34bc551c80625e78e9066f8c77e3c8322d94b1ec16467ee70db43832",
+      "size_bytes": 4706
+    },
+    "src/main/java/vn/edu/atbm/mssv1150080127/model/SecurePackageResult.java": {
+      "sha256": "0e12990b0620a21817b02224e6f932238a515c5f5237eb8e9638c2da3be5f0e1",
+      "size_bytes": 1436
+    },
+    "src/main/java/vn/edu/atbm/mssv1150080127/util/AesGcmVectorVerifier.java": {
+      "sha256": "cb67ed073beef6b320f086a3fa66943e73f3b6d6e6870d98b1e60f2b988a3933",
+      "size_bytes": 1395
+    },
+    "src/main/java/vn/edu/atbm/mssv1150080127/util/KtsOaepVectors.java": {
+      "sha256": "c1ca101f7d85c00c8d401071aab61ba11563c45b414f4831a8fc1268aa7cddc3",
+      "size_bytes": 5023
+    },
+    "src/main/java/vn/edu/atbm/mssv1150080127/util/NistAcvpParser.java": {
+      "sha256": "63e52ca0cf8e9530189247397fa3b5a07cf6b74165568fb55016c1cac7b0376e",
+      "size_bytes": 3791
+    },
+    "src/main/java/vn/edu/atbm/mssv1150080127/util/ReferenceChecks.java": {
+      "sha256": "cbd00908405f6d29d3c68da5c6565152a1c59ccaef237c269e6fbf097a9564c1",
+      "size_bytes": 3307
+    },
+    "src/main/java/vn/edu/atbm/mssv1150080127/web/WebServerApp.java": {
+      "sha256": "39da6508e212fdfa686d6dc1c5c667ddf5af240f45f44ec2b198aa57cca4588d",
+      "size_bytes": 2246
+    },
+    "src/main/java/vn/edu/atbm/mssv1150080127/web/controller/CryptoApiController.java": {
+      "sha256": "14fefb5c14215efc41496e8a1544ad2b86f352515e9f09faf9aab2af21eb057e",
+      "size_bytes": 5603
+    },
+    "src/main/java/vn/edu/atbm/mssv1150080127/web/service/CryptoWebService.java": {
+      "sha256": "af133cf27dbddf46d479e27098f531c8b1ba088367c5bd2a52e2ea4a1e777396",
+      "size_bytes": 12499
+    },
+    "src/main/resources/static/index.html": {
+      "sha256": "800a1a73236860f1444fc3424bebc4845f6aac14343cf2179eb36e6cb997c1dc",
+      "size_bytes": 23619
+    },
+    "src/test/java/vn/edu/atbm/mssv1150080127/AesGcmVectorTest.java": {
+      "sha256": "1a5fdf12cedcab32157fac2e5a4989991c25645f02af71773d98bee49d6a2c98",
+      "size_bytes": 1608
+    },
+    "src/test/java/vn/edu/atbm/mssv1150080127/DatasetIntegrityTest.java": {
+      "sha256": "be2e144edadd1162b6e151ac3cd0a789ea0a841cc367d590e6d57d320ea88c8a",
+      "size_bytes": 2434
+    },
+    "src/test/java/vn/edu/atbm/mssv1150080127/PayloadCipherTest.java": {
+      "sha256": "0c9d4c139758e975114b1ce96cc3d9b3708e3fd05914dfa4aa54c1a8f54068ad",
+      "size_bytes": 4204
+    },
+    "src/test/java/vn/edu/atbm/mssv1150080127/RsaOaepInteropTest.java": {
+      "sha256": "77825b71590e1d0cec0195f923eeff510e6a60cf4b3ddbfa4b8c34de419ee67e",
+      "size_bytes": 2567
+    },
+    "src/test/java/vn/edu/atbm/mssv1150080127/RsaOaepVectorTest.java": {
+      "sha256": "8cf19fc8fa75e4041730a192fd8a7c15794d9af9fd2ded9aabec63177b3d625a",
+      "size_bytes": 2999
+    },
+    "src/test/java/vn/edu/atbm/mssv1150080127/SecurePackageTest.java": {
+      "sha256": "c001d8d4e2e1689b66275f1369848d1da7f6a17ba88b27b24043188098c6e251",
+      "size_bytes": 5007
+    },
+    "src/test/java/vn/edu/atbm/mssv1150080127/SignedPackageTest.java": {
+      "sha256": "e0998f82435c1fa140a4dbc9c11dd3797d59cf4c6070797a8af10ce528190e83",
+      "size_bytes": 4484
+    },
+    "src/test/java/vn/edu/atbm/mssv1150080127/WebValidationTest.java": {
+      "sha256": "3074cb14753a5462adbb0204737cffc5f3d2a59e1fb24d005165e477bc892f9e",
+      "size_bytes": 1006
+    },
+    "src/test/resources/nist-acvp/aes-gcm-sample.json": {
+      "sha256": "291de94acc6ccc992c6057d58b6e325961f447b4097e43ba0fbc05165998f5f0",
+      "size_bytes": 72725
+    },
+    "src/test/resources/nist-acvp/generated-aes256/expectedResults.json": {
+      "sha256": "4c5f65f2a4439f75a23ae4aa9e7fed8534276c66f5d635e604b0e075201d7d45",
+      "size_bytes": 22273
+    },
+    "src/test/resources/nist-acvp/generated-aes256/generation.log": {
+      "sha256": "4ac734e92c1ab2475a2e3c18c5384729cd35c53900e96c70f2f045c4adb96f12",
+      "size_bytes": 179
+    },
+    "src/test/resources/nist-acvp/generated-aes256/internalProjection.json": {
+      "sha256": "291de94acc6ccc992c6057d58b6e325961f447b4097e43ba0fbc05165998f5f0",
+      "size_bytes": 72725
+    },
+    "src/test/resources/nist-acvp/generated-aes256/origin.json": {
+      "sha256": "a03e3f7d6f57565b70db6be46e194788c24f54d46d6e65b061b485d387f0ccc0",
+      "size_bytes": 1095
+    },
+    "src/test/resources/nist-acvp/generated-aes256/prompt.json": {
+      "sha256": "cd2e82af37498571cc574d43f6ef06bab9455e962f18b345fd4a60548f6c1a62",
+      "size_bytes": 46997
+    },
+    "src/test/resources/nist-acvp/generated-aes256/registration.json": {
+      "sha256": "339feb0f7ed9c2b56d8a25c49f9dcddaedb8b737198f39a442c51de830b66de0",
+      "size_bytes": 350
+    },
+    "src/test/resources/nist-acvp/generated-kts-sha256/Validate.log": {
+      "sha256": "b40da8ec1476dd4820e6158d04785c08426a9814750336d48625ce0822a84349",
+      "size_bytes": 184
+    },
+    "src/test/resources/nist-acvp/generated-kts-sha256/expectedResults.json": {
+      "sha256": "53aaebf3629d8035d1245cf02944c8396389ceb02014fe8857641389ffd02713",
+      "size_bytes": 8091
+    },
+    "src/test/resources/nist-acvp/generated-kts-sha256/generation.log": {
+      "sha256": "b629fd94bfb91b2400f9ccee8c63b2a402c5aec722d270587f81a4107b61b7dc",
+      "size_bytes": 182
+    },
+    "src/test/resources/nist-acvp/generated-kts-sha256/internalProjection.json": {
+      "sha256": "2a9a31a7650ac7d59bab4fbf62751be885c1b4b6f7f9726f70fba228fadcdb5d",
+      "size_bytes": 52125
+    },
+    "src/test/resources/nist-acvp/generated-kts-sha256/iutResponses.json": {
+      "sha256": "ee023640d2f8f33c74173cf6c33049d41a6b6887c635685084dbec8a1c6f2f79",
+      "size_bytes": 8092
+    },
+    "src/test/resources/nist-acvp/generated-kts-sha256/java-validation-evidence.json": {
+      "sha256": "be38d27bf473b3a3e0188e1a4497d15011c9e49500472ea476f549ad9358b9cd",
+      "size_bytes": 898
+    },
+    "src/test/resources/nist-acvp/generated-kts-sha256/negative-validation.json": {
+      "sha256": "cc936afe59f464e8071766435066efbac5b40daa825774f0e9df5a0e07c3bddc",
+      "size_bytes": 1208
+    },
+    "src/test/resources/nist-acvp/generated-kts-sha256/negative-validation.log": {
+      "sha256": "542bc2673669640652c4fa6fb8ba87c813463145cff0cefa2ab9a40cee5bf789",
+      "size_bytes": 182
+    },
+    "src/test/resources/nist-acvp/generated-kts-sha256/negativeResponses.json": {
+      "sha256": "521846d31e851bf2e9d4f45a7a313ecf90710f9d382237d9958e69a5341568d7",
+      "size_bytes": 8092
+    },
+    "src/test/resources/nist-acvp/generated-kts-sha256/origin.json": {
+      "sha256": "97b03175470a6cd13454e8bd3994f9c9893bf38305685cf146e7c961ddb4495b",
+      "size_bytes": 1099
+    },
+    "src/test/resources/nist-acvp/generated-kts-sha256/prompt.json": {
+      "sha256": "3813de78b78381a80969a13f77183d3687d9308501d53971e2d9171772c1d162",
+      "size_bytes": 29577
+    },
+    "src/test/resources/nist-acvp/generated-kts-sha256/registration.json": {
+      "sha256": "b961b4e625d6c36ea7696fa15b4d00877fa6b570dec8f50c2743f7694ec9d0ba",
+      "size_bytes": 484
+    },
+    "src/test/resources/nist-acvp/generated-kts-sha256/validation.json": {
+      "sha256": "299b62799697468a75d3736bd699895c17479dac6dc74bb2763a191ae0eb4113",
+      "size_bytes": 1170
+    },
+    "src/test/resources/nist-acvp/generated-kts-sha256/validation.log": {
+      "sha256": "542bc2673669640652c4fa6fb8ba87c813463145cff0cefa2ab9a40cee5bf789",
+      "size_bytes": 182
+    },
+    "src/test/resources/nist-acvp/manifest.json": {
+      "sha256": "4b42328ad89ac75f21f1e4fdb92221b4b7af6d5fb9423f216b39fb0cde618b35",
+      "size_bytes": 4744
+    },
+    "src/test/resources/nist-acvp/upstream/NIST-NOTICE.txt": {
+      "sha256": "d5a569884ee83bd1c4737042d0a2cc7d68c6950690f75a73ef14f505a9aa3555",
+      "size_bytes": 21473
+    },
+    "src/test/resources/nist-acvp/validated-source/KtsOaepVectors.java.txt": {
+      "sha256": "f0f7616ef9eb8bb351ca87ef024f2de55953ef6710716c54b0e37f230b934eec",
+      "size_bytes": 5108
+    },
+    "tools/nist-generation/config.json": {
+      "sha256": "57412ca59b672a584a2868864ac98bc92d08da27ab980adb073e0f65ebd07c63",
+      "size_bytes": 1175
+    }
+  }
+}

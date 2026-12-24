@@ -1,0 +1,22 @@
+{
+  "checked_utc": "2026-12-08T01:54:10.254692+00:00",
+  "junit": {
+    "tests": 168,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "http_groups": 14,
+  "primitive_roundtrips": 930,
+  "package_roundtrips": 3720,
+  "corpora": 3,
+  "unique_original_files": 31,
+  "all_roundtrips_correct": true,
+  "security_cases_expected": 48,
+  "signed_extra_bytes_verified": 264,
+  "seven_sections_ordered": true,
+  "research_references": 4,
+  "clickable_doi_links": 4,
+  "source_files_hashed": 92,
+  "not_certification": true
+}

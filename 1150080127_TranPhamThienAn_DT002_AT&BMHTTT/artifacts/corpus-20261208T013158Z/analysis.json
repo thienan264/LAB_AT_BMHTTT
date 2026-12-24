@@ -1,0 +1,19 @@
+{
+  "primitive_observations": 930,
+  "package_observations": 3720,
+  "correct_roundtrips": 4650,
+  "security_cases": 48,
+  "security_expected_outcomes": 48,
+  "public_files_before": 32,
+  "public_files_after": 31,
+  "removed_duplicate": [
+    {
+      "file": "Calgary/pic",
+      "duplicate_of": "Canterbury/ptt5",
+      "sha256": "0ec3a75089bb52342813496b17e51377bc9eba3cb519a444d67025354841d650"
+    }
+  ],
+  "ci_jvm": "t interval of three per-JVM whole-corpus totals, df=2, exploratory",
+  "ci_bootstrap": "paired resampling of file identities (2000 draws, seed42), not independence of timing repeats",
+  "scope": "No hardware equivalence to the papers, no predictive model, no SOTA superiority claim"
+}

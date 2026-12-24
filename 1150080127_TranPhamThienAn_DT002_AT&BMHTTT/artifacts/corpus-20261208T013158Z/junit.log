@@ -1,0 +1,60 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------< vn.edu.atbm:atbm-final-1150080127 >------------------
+[INFO] Building atbm-final-1150080127 2.0.0-FINAL
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ atbm-final-1150080127 ---
+[INFO] Deleting /Users/thienan/Desktop/1150080127_TranPhamThienAn_DT002_GK_AT&BMHTTT/target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ atbm-final-1150080127 ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ atbm-final-1150080127 ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 20 source files with javac [debug release 21] to target/classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ atbm-final-1150080127 ---
+[INFO] Copying 24 resources from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ atbm-final-1150080127 ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 8 source files with javac [debug release 21] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.6:test (default-test) @ atbm-final-1150080127 ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running vn.edu.atbm.mssv1150080127.AesGcmVectorTest
+[INFO] Tests run: 121, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.172 s -- in vn.edu.atbm.mssv1150080127.AesGcmVectorTest
+[INFO] Running vn.edu.atbm.mssv1150080127.SecurePackageTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.315 s -- in vn.edu.atbm.mssv1150080127.SecurePackageTest
+[INFO] Running vn.edu.atbm.mssv1150080127.RsaOaepInteropTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.070 s -- in vn.edu.atbm.mssv1150080127.RsaOaepInteropTest
+[INFO] Running vn.edu.atbm.mssv1150080127.RsaOaepVectorTest
+[INFO] Tests run: 22, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.243 s -- in vn.edu.atbm.mssv1150080127.RsaOaepVectorTest
+[INFO] Running vn.edu.atbm.mssv1150080127.WebValidationTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.139 s -- in vn.edu.atbm.mssv1150080127.WebValidationTest
+[INFO] Running vn.edu.atbm.mssv1150080127.SignedPackageTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.342 s -- in vn.edu.atbm.mssv1150080127.SignedPackageTest
+[INFO] Running vn.edu.atbm.mssv1150080127.PayloadCipherTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.168 s -- in vn.edu.atbm.mssv1150080127.PayloadCipherTest
+[INFO] Running vn.edu.atbm.mssv1150080127.DatasetIntegrityTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in vn.edu.atbm.mssv1150080127.DatasetIntegrityTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 168, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- dependency:3.7.0:build-classpath (default-cli) @ atbm-final-1150080127 ---
+[INFO] Wrote classpath file '/Users/thienan/Desktop/1150080127_TranPhamThienAn_DT002_GK_AT&BMHTTT/target/final-classpath.txt'.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.355 s
+[INFO] Finished at: 2026-12-08T08:32:03+07:00
+[INFO] ------------------------------------------------------------------------

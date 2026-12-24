@@ -1,0 +1,62 @@
+{
+  "scope": "Concurrent isolated loopback endpoints; temporary identities only",
+  "checks": [
+    {
+      "check": "Separate private keystores; no peer public key is pre-trusted",
+      "pass": true
+    },
+    {
+      "check": "Both processes run concurrently; missing peer trust blocks operations",
+      "pass": true
+    },
+    {
+      "check": "Certificate export/import requires matching full SHA-256 SPKI fingerprint; private keystores unchanged",
+      "pass": true
+    },
+    {
+      "check": "Pinned peer replacement is rejected; no silent in-session key rotation",
+      "pass": true
+    },
+    {
+      "check": "Host, Origin and cross-site protections apply to both endpoints and certificate export",
+      "pass": true
+    },
+    {
+      "check": "6 signed round-trips: empty, UTF-8 filename, binary, GZIP on/off; exact file and SHA-256 match",
+      "pass": true
+    },
+    {
+      "check": "Verify-only returns no plaintext/download; roles cannot perform peer private-key operations",
+      "pass": true
+    },
+    {
+      "check": "Changed signature, truncation, appended bytes, unsigned downgrade and wrong recipient fail without plaintext or exception-class leakage",
+      "pass": true
+    },
+    {
+      "check": "Traversal-like upload filenames and oversized plaintext rejected",
+      "pass": true
+    },
+    {
+      "check": "Both AEAD algorithms survive HTTP signed round-trip with/without GZIP; invalid algorithm rejected",
+      "pass": true
+    },
+    {
+      "check": "140 live NIST reference cases pass independently at each endpoint",
+      "pass": true
+    },
+    {
+      "check": "Chrome UI: wrong/correct fingerprint import at both endpoints, Alice upload/download, Bob verify-only/decrypt/download, NIST table, mobile layout, no JS errors",
+      "pass": true
+    },
+    {
+      "check": "Both processes restart with pinned peer keys and decrypt saved pre-restart packages",
+      "pass": true
+    },
+    {
+      "check": "Wrong keystore password fails startup without replacing persistent keys",
+      "pass": true
+    }
+  ],
+  "passed": 14
+}

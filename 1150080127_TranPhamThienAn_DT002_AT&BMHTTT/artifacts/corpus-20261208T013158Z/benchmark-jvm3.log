@@ -1,0 +1,49 @@
+jvm3 completed Calgary/news
+jvm3 completed Large/E.coli
+jvm3 completed Canterbury/xargs.1
+jvm3 completed Calgary/obj1
+jvm3 completed Calgary/paper4
+jvm3 completed Calgary/geo
+jvm3 completed Large/world192.txt
+jvm3 completed Calgary/book1
+jvm3 completed Canterbury/plrabn12.txt
+jvm3 completed Canterbury/lcet10.txt
+jvm3 completed Large/bible.txt
+jvm3 completed Calgary/progc
+jvm3 completed Canterbury/fields.c
+jvm3 completed Calgary/progl
+jvm3 completed Canterbury/alice29.txt
+jvm3 completed Calgary/book2
+jvm3 completed Calgary/obj2
+jvm3 completed Calgary/trans
+jvm3 completed Canterbury/kennedy.xls
+jvm3 completed Calgary/progp
+jvm3 completed Canterbury/cp.html
+jvm3 completed Canterbury/asyoulik.txt
+jvm3 completed Canterbury/grammar.lsp
+jvm3 completed Calgary/paper3
+jvm3 completed Calgary/paper1
+jvm3 completed Calgary/paper6
+jvm3 completed Calgary/paper5
+jvm3 completed Calgary/paper2
+jvm3 completed Canterbury/ptt5
+jvm3 completed Canterbury/sum
+jvm3 completed Calgary/bib
+       31.65 real        33.95 user         0.30 sys
+           276185088  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               18214  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   3  signals received
+                   0  voluntary context switches
+               16992  involuntary context switches
+        220069083175  instructions retired
+        109255594550  cycles elapsed
+           208423808  peak memory footprint

@@ -1,0 +1,14 @@
+PASS: Separate private keystores; no peer public key is pre-trusted
+PASS: Both processes run concurrently; missing peer trust blocks operations
+PASS: Certificate export/import requires matching full SHA-256 SPKI fingerprint; private keystores unchanged
+PASS: Pinned peer replacement is rejected; no silent in-session key rotation
+PASS: Host, Origin and cross-site protections apply to both endpoints and certificate export
+PASS: 6 signed round-trips: empty, UTF-8 filename, binary, GZIP on/off; exact file and SHA-256 match
+PASS: Verify-only returns no plaintext/download; roles cannot perform peer private-key operations
+PASS: Changed signature, truncation, appended bytes, unsigned downgrade and wrong recipient fail without plaintext or exception-class leakage
+PASS: Traversal-like upload filenames and oversized plaintext rejected
+PASS: Both AEAD algorithms survive HTTP signed round-trip with/without GZIP; invalid algorithm rejected
+PASS: 140 live NIST reference cases pass independently at each endpoint
+PASS: Chrome UI: wrong/correct fingerprint import at both endpoints, Alice upload/download, Bob verify-only/decrypt/download, NIST table, mobile layout, no JS errors
+PASS: Both processes restart with pinned peer keys and decrypt saved pre-restart packages
+PASS: Wrong keystore password fails startup without replacing persistent keys

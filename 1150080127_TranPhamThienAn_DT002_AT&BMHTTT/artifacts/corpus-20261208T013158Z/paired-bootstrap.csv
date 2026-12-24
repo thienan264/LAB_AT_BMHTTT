@@ -1,0 +1,4 @@
+Corpus,Paired_Files,Bootstrap_Replicates,Bootstrap_Seed,AES_over_ChaCha_Encrypt_Time,CI95_Low,CI95_High,Interpretation
+Canterbury,11,2000,42,0.7464029192055337,0.4548302393963543,1.3606121883206124,"Above 1: ChaCha faster; below 1: AES faster. File-resampling workload CI, not a cross-machine guarantee."
+Calgary,17,2000,42,1.7816050070505258,1.2219478377043518,2.3270905189010875,"Above 1: ChaCha faster; below 1: AES faster. File-resampling workload CI, not a cross-machine guarantee."
+Large,3,2000,42,3.378560848836522,2.2565025693027043,4.630529824748427,"Above 1: ChaCha faster; below 1: AES faster. File-resampling workload CI, not a cross-machine guarantee."
